@@ -1,0 +1,18 @@
+{
+  "id": "family-demo",
+  "version": 1,
+  "widthMm": 466,
+  "heightMm": 266,
+  "background": "background.svg",
+  "layers": [
+    {
+      "id": "title",
+      "text": "Наша история",
+      "x": 350,
+      "y": 180,
+      "font": "Georgia",
+      "sizePt": 36,
+      "color": "#514536"
+    }
+  ]
+}
