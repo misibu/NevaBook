@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "family-demo",
+      "category": "Семейные",
+      "title": "Наша история",
+      "preview": "family-demo/preview.svg",
+      "manifest": "family-demo/template.json"
+    }
+  ]
+}
